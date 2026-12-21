@@ -20,12 +20,20 @@ ALPHA / DIGIT / "-" / "." / "_" / "~"
 RFC 3986 не устанавливает формат пар `имя=значение`. Имя `RFC3986` обозначает профиль библиотеки, основанный на
 правилах процентного кодирования RFC 3986.
 
+## FormUrlEncoded
+
+```bsl
+ФорматыПараметровЗапросаURL.FormUrlEncoded()
+```
+
+Возвращает строку `FormUrlEncoded`. Формат следует алгоритму
+[WHATWG `application/x-www-form-urlencoded`](https://url.spec.whatwg.org/#application-x-www-form-urlencoded):
+пробел кодируется как `+`, исходный `+` как `%2B`, а каждая пара получает строковое значение.
+
 ## ВебФорма
 
 ```bsl
 ФорматыПараметровЗапросаURL.ВебФорма()
 ```
 
-Возвращает строку `FormUrlEncoded`. Формат следует алгоритму
-[WHATWG `application/x-www-form-urlencoded`](https://url.spec.whatwg.org/#application-x-www-form-urlencoded):
-пробел кодируется как `+`, исходный `+` как `%2B`, а каждая пара получает строковое значение.
+Устаревший алиас [`FormUrlEncoded()`](#formurlencoded).
